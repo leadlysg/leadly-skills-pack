@@ -6,7 +6,7 @@ Marketing skills for Claude and ChatGPT, built for owners of small service busin
 the same way every time: it asks only what that job needs, does the work, and hands you the result. Nothing is ever
 sent, posted or deleted for you.
 
-Built by [Leadly](https://www.leadly.sg). Version 0.3.2.
+Built by [Leadly](https://www.leadly.sg). Version 0.3.3.
 
 ## What are skills?
 
@@ -27,12 +27,14 @@ ask in plain words, for example "analyse my ads". There is nothing to set up fir
 Install from this repository and new or improved skills reach you as we publish them. A downloaded ZIP does not
 update.
 
-### Claude (web and desktop)
+### Claude (web and desktop, paid plans)
 
 1. In the sidebar, click **Plugins**.
 2. Click **Add**, then **Add marketplace**.
 3. Enter `leadlysg/leadly-skills-pack`.
-4. Install **leadly** from the list.
+4. Click **Leadly** in the list and add it.
+
+To get new skills, open the marketplace's menu on the **Plugins** page and choose **Check for updates**.
 
 ### Claude Code
 

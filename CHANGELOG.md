@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.3 (2026-12-04)
+
+Install steps for the Claude app corrected: a paid plan is needed, and how to get updates.
+
 ## 0.3.2 (2026-12-04)
 
 The pack moved to github.com/leadlysg/leadly-skills-pack. Installs from the old address are redirected.

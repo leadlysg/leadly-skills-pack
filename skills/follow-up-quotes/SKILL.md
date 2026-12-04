@@ -2,7 +2,7 @@
 name: follow-up-quotes
 description: "Follow up quotes and prices a business sent that got no answer. Use it when the person says 'follow up my quotes', 'chase my quotes', 'who went quiet', 'chase leads', or 'follow up proposals'. It needs Gmail connected; without it, it stops. It finds sent quotes with no reply, works out which follow-up is due, drafts each one and never sends."
 metadata:
-  version: 0.5.0
+  version: 0.5.1
 ---
 
 # Follow up my quotes

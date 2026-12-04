@@ -1,8 +1,12 @@
 # Changelog
 
+## 0.5.1 (2026-12-04)
+
+The coding-agent pack moved to its own repository, leadlysg/leadly-skills-pack-code. Install it the same way.
+
 ## 0.5.0 (2026-12-04)
 
-A second plugin, leadly-code: 15 marketing data skills for Claude Code and Codex (keyword research, competitor ads, prospect lists, audits, ad creative), each with one tool and your own key.
+A second plugin, leadly-skills-pack-code: 15 marketing data skills for Claude Code and Codex (keyword research, competitor ads, prospect lists, audits, ad creative), each with one tool and your own key.
 
 ## 0.4.0 (2026-12-04)
 

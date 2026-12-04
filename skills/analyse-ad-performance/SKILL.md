@@ -2,7 +2,7 @@
 name: analyse-ad-performance
 description: "Analyse Meta (Facebook and Instagram) ad performance for a small business from a Meta Ads Manager export. It needs the export; without it, it stops. Use it when the person says 'analyse my ads', 'how are my ads doing', 'ad performance', 'week on week', 'month on month', 'why did my cost per lead go up', 'is my ad money wasted', or uploads an ads export. It shows them how to export the right file, compares this week with last week or this month with last month on the numbers that matter for their kind of campaign, says what changed and why, and gives up to three things to do."
 metadata:
-  version: 0.5.0
+  version: 0.5.1
 ---
 
 # Analyse ad performance

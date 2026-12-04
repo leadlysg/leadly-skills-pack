@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "The Leadly Skills Pack for ChatGPT and Claude.",
-    "version": "0.5.0"
+    "version": "0.5.1"
   },
   "plugins": [
     {
@@ -15,9 +15,12 @@
       "source": "./"
     },
     {
-      "name": "leadly-code",
+      "name": "leadly-skills-pack-code",
       "description": "15 marketing data skills for Claude Code and Codex, using your own DataForSEO, Firecrawl, OpenSEO and other keys.",
-      "source": "./plugins/leadly-code"
+      "source": {
+        "source": "github",
+        "repo": "leadlysg/leadly-skills-pack-code"
+      }
     }
   ]
 }

@@ -2,7 +2,7 @@
 name: clean-up-my-mailbox
 description: "Clean up a business mailbox once and set how it should stay from now on. Use it when the person says 'clean up my mailbox', 'clean my inbox', 'sort out my email', 'my inbox is a mess', 'organise my mailbox', 'set up labels', or 'set up email rules'. It needs Gmail connected; without it, it stops. It reads what is really in the mailbox, asks how they want it to work, saves those choices, files the old mail only after they say yes, and gives the rules that keep new mail sorted. It never deletes and never sends."
 metadata:
-  version: 0.5.0
+  version: 0.5.1
 ---
 
 # Clean up my mailbox

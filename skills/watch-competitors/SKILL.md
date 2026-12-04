@@ -2,7 +2,7 @@
 name: watch-competitors
 description: "Compare a small business with its competitors from their public websites. Use it when the person says 'watch my competitors', 'what are my competitors doing', 'compare me with my competitors', 'competitor prices', or 'what changed at my competitors'. It needs no tool: it reads public pages. It builds one table of offers, prices, promises and proof, says where the business is stronger or weaker, and on later runs reports only what changed."
 metadata:
-  version: 0.5.0
+  version: 0.5.1
 ---
 
 # Watch my competitors

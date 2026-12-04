@@ -2,7 +2,7 @@
 name: win-back-past-customers
 description: "Bring back customers who stopped buying or visiting, from the business's HubSpot CRM. Use it when the person says 'win back past customers', 'lapsed customers', 'old customers', 'reactivate', or 'who stopped coming'. It needs HubSpot connected; without it, it stops. It finds lapsed contacts, groups them, writes one message per group and saves drafts or tasks; it never sends."
 metadata:
-  version: 0.5.0
+  version: 0.5.1
 ---
 
 # Win back past customers

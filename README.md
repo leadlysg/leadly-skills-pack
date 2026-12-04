@@ -6,7 +6,7 @@ Marketing skills for Claude and ChatGPT, built for owners of small service busin
 the same way every time: it asks only what that job needs, does the work, and hands you the result. Nothing is ever
 sent, posted or deleted for you.
 
-Built by [Leadly](https://www.leadly.sg). Version 0.3.0.
+Built by [Leadly](https://www.leadly.sg). Version 0.3.1.
 
 ## What are skills?
 

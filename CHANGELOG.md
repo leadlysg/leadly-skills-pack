@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 (2026-12-04)
+
+The Leadly icon, a public README and install from this repository so updates reach you.
+
 ## 0.3.0 (2026-12-04)
 
 Separate skills, each working on its own; the set-up wizard is gone. The brand kit is optional (save-my-brand-kit).

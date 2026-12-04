@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2 (2026-12-04)
+
+The pack moved to github.com/leadlysg/leadly-skills-pack. Installs from the old address are redirected.
+
 ## 0.3.1 (2026-12-04)
 
 The Leadly icon, a public README and install from this repository so updates reach you.

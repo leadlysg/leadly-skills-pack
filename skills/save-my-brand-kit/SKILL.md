@@ -2,7 +2,7 @@
 name: save-my-brand-kit
 description: "Make or update the Leadly Brand Kit: one short file about a business (what it sells, who to, prices, voice, look) that the other Leadly skills read so they ask fewer questions. Use it only when the person asks to save, make or update their brand kit or business details. Never run it as a step before another skill."
 metadata:
-  version: 0.3.1
+  version: 0.3.2
 ---
 
 # Save my brand kit

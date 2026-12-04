@@ -2,7 +2,7 @@
 name: content-consistency
 description: "Plan social media content that looks and sounds like one business, using their saved Brand Kit. Use it when the person says 'plan my posts', 'plan my content', 'content for next month', 'twelve posts', 'what should I post', 'social media plan', 'make my posts consistent', or asks for posts in their brand. It needs the Brand Kit and asks for it if missing. It plans twelve posts for the next four weeks in a table with captions in their voice, and makes the pictures in Canva when Canva is connected, or writes a picture brief for each post when it is not."
 metadata:
-  version: 0.3.1
+  version: 0.3.2
 ---
 
 # Content consistency

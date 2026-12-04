@@ -6,7 +6,7 @@ Marketing skills for Claude and ChatGPT, built for owners of small service busin
 the same way every time: it asks only what that job needs, does the work, and hands you the result. Nothing is ever
 sent, posted or deleted for you.
 
-Built by [Leadly](https://www.leadly.sg). Version 0.3.1.
+Built by [Leadly](https://www.leadly.sg). Version 0.3.2.
 
 ## What are skills?
 
@@ -31,13 +31,13 @@ update.
 
 1. In the sidebar, click **Plugins**.
 2. Click **Add**, then **Add marketplace**.
-3. Enter `leadlysg-dev/leadly-skills-pack`.
+3. Enter `leadlysg/leadly-skills-pack`.
 4. Install **leadly** from the list.
 
 ### Claude Code
 
 ```bash
-/plugin marketplace add leadlysg-dev/leadly-skills-pack
+/plugin marketplace add leadlysg/leadly-skills-pack
 /plugin install leadly@leadly-skills-pack
 ```
 
@@ -47,14 +47,14 @@ choose `leadly-skills-pack` and turn on auto-update. Or update by hand with `/pl
 ### Codex
 
 ```bash
-codex plugin marketplace add leadlysg-dev/leadly-skills-pack
+codex plugin marketplace add leadlysg/leadly-skills-pack
 ```
 
 Then install **leadly** from inside a Codex session. Update with `codex plugin marketplace upgrade`.
 
 ### ChatGPT
 
-1. Download `leadly-skills-pack.zip` from the [latest release](https://github.com/leadlysg-dev/leadly-skills-pack/releases/latest).
+1. Download `leadly-skills-pack.zip` from the [latest release](https://github.com/leadlysg/leadly-skills-pack/releases/latest).
 2. In the sidebar, click **Plugins**.
 3. Click **Add**, then **Upload plugin archive**, and choose the file.
 
@@ -92,7 +92,7 @@ See [CHANGELOG.md](CHANGELOG.md) and [VERSIONS.md](VERSIONS.md).
 
 ## Questions
 
-[Open an issue](https://github.com/leadlysg-dev/leadly-skills-pack/issues), or write to hello@leadly.sg.
+[Open an issue](https://github.com/leadlysg/leadly-skills-pack/issues), or write to hello@leadly.sg.
 
 ## License
 

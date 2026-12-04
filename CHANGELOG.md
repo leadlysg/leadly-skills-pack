@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.5 (2026-12-04)
+
+Privacy and terms links; the icon re-saved for the Claude Directory's checks.
+
 ## 0.3.4 (2026-12-04)
 
 A cleaner copy of the Leadly icon.

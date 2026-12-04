@@ -2,7 +2,7 @@
 name: monthly-newsletter
 description: "Write a business's monthly email newsletter and create it as a draft in Mailchimp. Use it when the person says 'write my newsletter', 'monthly email', 'email my list', 'newsletter for this month', or 'Mailchimp campaign'. It needs Mailchimp connected; without it, it stops. It asks for this month's news, writes the issue and five subject lines in the business's voice, and saves a draft campaign; it never schedules or sends."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # Write my newsletter

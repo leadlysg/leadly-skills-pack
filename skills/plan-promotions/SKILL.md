@@ -2,7 +2,7 @@
 name: plan-promotions
 description: "Plan a small business's promotions for the year. Use it when the person says 'plan my promotions', 'promotion calendar', 'what promotions should I run', 'plan my offers', or 'sales calendar'. It needs no tool. It builds a 12-month calendar of promotions on the dates that matter to the business and writes the next one out in full, ready for posts, the newsletter and ads."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # Plan my promotions

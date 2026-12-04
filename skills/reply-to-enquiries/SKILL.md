@@ -2,7 +2,7 @@
 name: reply-to-enquiries
 description: "Answer the enquiries waiting in a business's Gmail with drafts in the owner's voice. Use it when the person says 'reply to my enquiries', 'answer my leads', 'who is waiting for a reply', 'draft replies', or 'answer my emails from customers'. It needs Gmail connected; without it, it stops. It finds enquiries with no reply, drafts each answer from the business's own facts, saves them as drafts and never sends."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # Reply to my enquiries

@@ -2,7 +2,7 @@
 name: content-consistency
 description: "Plan and design social media posts that look and sound like one business, in Canva. It needs Canva connected; without it, it stops. Use it when the person says 'plan my posts', 'plan my content', 'content for next month', 'twelve posts', 'what should I post', 'social media plan', 'make my posts consistent', or asks for posts in their brand. It plans twelve posts for the next four weeks in a table, writes the captions in their voice and makes each design in Canva."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # Content consistency

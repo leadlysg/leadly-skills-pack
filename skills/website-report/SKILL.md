@@ -2,7 +2,7 @@
 name: website-report
 description: "Compare a business's website traffic between two periods from Google Analytics 4 export files. Use it when the person says 'report on my website', 'website traffic', 'how is my website doing', 'Google Analytics report', or 'where do my visitors come from'. It needs the GA4 export files; without them, it stops. It compares visits by source and top pages, says what moved and the likely reason, and lists three things to look at."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # Report on my website

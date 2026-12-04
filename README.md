@@ -6,7 +6,7 @@ Marketing skills for Claude and ChatGPT, built for owners of small service busin
 the same way every time: it asks only what that job needs, does the work, and hands you the result. Nothing is ever
 sent, posted or deleted for you.
 
-Built by [Leadly](https://www.leadly.sg). Version 0.4.0.
+Built by [Leadly](https://www.leadly.sg). Version 0.5.0.
 
 ## What are skills?
 
@@ -71,6 +71,18 @@ Then install **leadly** from inside a Codex session. Update with `codex plugin m
 3. Click **Add**, then **Upload plugin archive**, and choose the file.
 
 An uploaded file does not update. Download the new release and upload it again when we publish one.
+
+### For coding agents: leadly-code
+
+A second plugin in the same marketplace, with marketing data skills for Claude Code and Codex: business crawl, keyword
+research, rank tracking, site and SEO audit, AI visibility, competitor Google and Meta ads, ad images and videos,
+prospect lists, prospect emails, audit pages and sending leads to a CRM. Each needs one tool and your own key (for
+example DataForSEO or Firecrawl), shows the cost before any paid call, and waits for your yes.
+
+```bash
+/plugin marketplace add leadlysg/leadly-skills-pack
+/plugin install leadly-code@leadly-skills-pack
+```
 
 ## Usage
 

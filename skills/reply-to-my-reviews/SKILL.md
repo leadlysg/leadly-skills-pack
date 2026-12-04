@@ -2,7 +2,7 @@
 name: reply-to-my-reviews
 description: "Reply to a business's Google reviews in its own voice. Use it when the person says 'reply to my reviews', 'answer my Google reviews', 'review replies', or 'deal with a bad review'. It needs the Windsor.ai connector linked to the business's Google Business Profile; without it, it stops. It reads unanswered reviews, drafts a reply for each, and posts only the ones the person approves."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # Reply to my reviews

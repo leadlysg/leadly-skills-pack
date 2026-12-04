@@ -2,7 +2,7 @@
 name: write-ads-from-what-worked
 description: "Write new Meta (Facebook and Instagram) ads based on what already worked. Use it when the person says 'write ads from what worked', 'new ads', 'write me new ad versions', 'more ads like my best one', or 'refresh my ads'. It needs a Meta Ads Manager export; without it, it stops. It finds the winning ads (running the analyse-ad-performance steps if there is no verdict yet), names what they share, and writes five new versions that each change one thing."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # Write ads from what worked

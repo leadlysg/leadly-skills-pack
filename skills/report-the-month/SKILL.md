@@ -2,7 +2,7 @@
 name: report-the-month
 description: "Write a one-page monthly marketing report from the ads and website analyses. Use it when the person says 'report the month', 'monthly report', 'how did this month go', or 'marketing report'. It needs no tool of its own, but it needs the results of 'analyse my ads' and 'report on my website' for the same month, and runs those skills' steps first if they are not in the chat."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # Report the month

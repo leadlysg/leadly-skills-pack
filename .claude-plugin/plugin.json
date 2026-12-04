@@ -1,6 +1,6 @@
 {
   "name": "leadly",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "description": "Leadly Skills Pack for ChatGPT and Claude: marketing jobs your AI does the same way every time. Each skill works on its own. Nothing is sent, posted or deleted for you.",
   "author": {
     "name": "Leadly",
@@ -12,7 +12,7 @@
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "displayName": "Leadly Skills Pack",
-  "privacyPolicyUrl": "https://www.leadly.sg/privacy",
+  "privacyPolicyUrl": "https://github.com/leadlysg/leadly-skills-pack/blob/main/PRIVACY.md",
   "termsOfServiceUrl": "https://www.leadly.sg/terms",
   "supportUrl": "https://github.com/leadlysg/leadly-skills-pack/issues",
   "documentationUrl": "https://github.com/leadlysg/leadly-skills-pack#readme",

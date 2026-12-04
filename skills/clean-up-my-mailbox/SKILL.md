@@ -1,8 +1,8 @@
 ---
 name: clean-up-my-mailbox
-description: "Clean up a business mailbox once and set how it should stay from now on. Use it when the person says 'clean up my mailbox', 'clean my inbox', 'sort out my email', 'my inbox is a mess', 'organise my mailbox', 'set up labels', or 'set up email rules'. It needs the mailbox connected (Gmail or Outlook). It reads what is really in the mailbox, asks how they want it to work, saves those choices, files the old mail only after they say yes, and gives the rules that keep new mail sorted. It never deletes and never sends."
+description: "Clean up a business mailbox once and set how it should stay from now on. Use it when the person says 'clean up my mailbox', 'clean my inbox', 'sort out my email', 'my inbox is a mess', 'organise my mailbox', 'set up labels', or 'set up email rules'. It needs Gmail connected; without it, it stops. It reads what is really in the mailbox, asks how they want it to work, saves those choices, files the old mail only after they say yes, and gives the rules that keep new mail sorted. It never deletes and never sends."
 metadata:
-  version: 0.3.6
+  version: 0.4.0
 ---
 
 # Clean up my mailbox
@@ -17,22 +17,15 @@ first and only ask for what it does not already answer. If there is no such file
 below. Start with the first question itself: no preamble, no set-up, and do not mention a kit, a file or what is
 missing. Never fill gaps from memory of earlier chats: ask.
 
-## What you can reach in this chat
+## This skill needs Gmail
 
-Look at the tools you actually have in this conversation. Do not guess and do not promise.
+It uses Gmail to read your mailbox and file the mail. Look at the tools you actually have in this chat. If none of them is Gmail, do not
+guess and do not offer another way. Say:
 
-- You have tools that search or read email: the mailbox is **connected**.
-- You have tools named for Canva: Canva is **connected**.
-- You have neither: that tool is **not connected**. The person may still use it; ask.
+"I need Gmail connected to do this. In Claude: open **Plugins** in the sidebar, then the **Connectors** tab, find
+Gmail and add it. In ChatGPT: open **Plugins** in the sidebar, find Gmail and add it. Then ask me again."
 
-If the kit's `## Tools` section says something different from what you can see now, believe what you can see now,
-and update the kit.
-
-## This skill needs the mailbox connected
-
-If you have no tools that read email, do not pretend. Say: "I need to see your mailbox to do this. In Claude: open
-**Plugins** in the sidebar, then the **Connectors** tab, find Gmail or Outlook and add it. Then say 'clean up my mailbox' again."
-Stop there. Pasted emails are not enough for this skill.
+Then stop.
 
 ## Step 1: look before you ask
 
@@ -95,10 +88,9 @@ and the clicks to do it themselves.
 
 ## Step 5: keep it that way
 
-For each label, give one rule that sorts new mail on arrival, written as steps for their mailbox. For Gmail: the
-search box, the filter icon, the "From" or "Has the words" line to enter, **Create filter**, tick **Apply the
-label** and, only if they chose to file it out of the inbox, **Skip the Inbox**. For Outlook: Settings, Mail, Rules,
-Add new rule. Keep it to the rules they need; six at most.
+For each label, give one Gmail filter that sorts new mail on arrival, as steps: the search box, the filter icon, the
+"From" or "Has the words" line to enter, **Create filter**, tick **Apply the label** and, only if they chose to file
+it out of the inbox, **Skip the Inbox**. Keep it to the filters they need; six at most.
 
 ## Rules that never bend
 

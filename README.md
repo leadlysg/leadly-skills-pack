@@ -6,7 +6,7 @@ Marketing skills for Claude and ChatGPT, built for owners of small service busin
 the same way every time: it asks only what that job needs, does the work, and hands you the result. Nothing is ever
 sent, posted or deleted for you.
 
-Built by [Leadly](https://www.leadly.sg). Version 0.3.6.
+Built by [Leadly](https://www.leadly.sg). Version 0.4.0.
 
 ## What are skills?
 
@@ -18,9 +18,19 @@ ask in plain words, for example "analyse my ads". There is nothing to set up fir
 | Skill | Say | What you get | What you need |
 |-------|-----|--------------|---------------|
 | [save-my-brand-kit](skills/save-my-brand-kit/) | "save my brand kit" | Optional. One short file about your business, so the other skills ask fewer questions. | Your website, or a few answers |
-| [analyse-ad-performance](skills/analyse-ad-performance/) | "analyse my ads" | This week against last week, or this month against last month, for your ads: what got better, what got worse, and what to change. | An export from your ad account (Meta or Google) |
-| [content-consistency](skills/content-consistency/) | "plan my posts" | Twelve posts for the next four weeks that sound and look like you, planned in a table; made in Canva if Canva is connected. | Canva connected, or nothing |
-| [clean-up-my-mailbox](skills/clean-up-my-mailbox/) | "clean up my mailbox" | Your mailbox sorted the way you want it from now on: the labels, the rules, and the old mail filed. | Your mailbox connected (Gmail or Outlook) |
+| [analyse-ad-performance](skills/analyse-ad-performance/) | "analyse my ads" | This week against last, or this month against last, for your Meta ads: what got better, what got worse, and up to three things to change. | Meta Ads export file |
+| [content-consistency](skills/content-consistency/) | "plan my posts" | Twelve posts for the next four weeks in your voice, designed in Canva. | Canva |
+| [clean-up-my-mailbox](skills/clean-up-my-mailbox/) | "clean up my mailbox" | Your mailbox sorted the way you choose, plus the filters that keep new mail sorted. Nothing deleted, nothing sent. | Gmail |
+| [watch-competitors](skills/watch-competitors/) | "watch my competitors" | What your competitors offer and charge, in one table, and on later runs only what changed. | No tool |
+| [reply-to-my-reviews](skills/reply-to-my-reviews/) | "reply to my reviews" | A reply to every unanswered Google review, in your voice, posted only the ones you approve. | Windsor.ai |
+| [write-ads-from-what-worked](skills/write-ads-from-what-worked/) | "write ads from what worked" | Five new Meta ads built on your best ad's angle, each testing one change. | Meta Ads export file |
+| [reply-to-enquiries](skills/reply-to-enquiries/) | "reply to my enquiries" | A reply to every enquiry still waiting, saved as Gmail drafts, from your real prices and hours. | Gmail |
+| [follow-up-quotes](skills/follow-up-quotes/) | "follow up my quotes" | A follow-up for every quote with no answer, saved as Gmail drafts, and who is due when. | Gmail |
+| [monthly-newsletter](skills/monthly-newsletter/) | "write my newsletter" | This month's newsletter written in your voice and saved as a draft campaign in Mailchimp. | Mailchimp |
+| [win-back-past-customers](skills/win-back-past-customers/) | "win back past customers" | Past customers who stopped coming, sorted into groups, with one message each saved in HubSpot. | HubSpot |
+| [plan-promotions](skills/plan-promotions/) | "plan my promotions" | A year of promotions on the dates that matter to you, and the next one written out. | No tool |
+| [website-report](skills/website-report/) | "report on my website" | Your website this period against the last: where visitors came from, what they read, what changed. | Google Analytics export file |
+| [report-the-month](skills/report-the-month/) | "report the month" | One page: your five key numbers this month against last, what happened, and three things for next month. | No tool |
 
 ## Installation
 

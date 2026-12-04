@@ -1,8 +1,8 @@
 ---
 name: analyse-ad-performance
-description: "Analyse ad performance for a small business from an export of their Meta (Facebook and Instagram) or Google Ads account. Use it when the person says 'analyse my ads', 'how are my ads doing', 'ad performance', 'week on week', 'month on month', 'why did my cost per lead go up', 'is my ad money wasted', or uploads an ads export. It shows them how to export the right file, compares this week with last week or this month with last month on the numbers that matter for their kind of campaign, says what changed and why, and gives up to three things to do."
+description: "Analyse Meta (Facebook and Instagram) ad performance for a small business from a Meta Ads Manager export. It needs the export; without it, it stops. Use it when the person says 'analyse my ads', 'how are my ads doing', 'ad performance', 'week on week', 'month on month', 'why did my cost per lead go up', 'is my ad money wasted', or uploads an ads export. It shows them how to export the right file, compares this week with last week or this month with last month on the numbers that matter for their kind of campaign, says what changed and why, and gives up to three things to do."
 metadata:
-  version: 0.3.6
+  version: 0.4.0
 ---
 
 # Analyse ad performance
@@ -17,23 +17,18 @@ first and only ask for what it does not already answer. If there is no such file
 below. Start with the first question itself: no preamble, no set-up, and do not mention a kit, a file or what is
 missing. Never fill gaps from memory of earlier chats: ask.
 
-If the kit's `## Tools` section says they run no ads, do not start the set-up. Say "Your Brand Kit says you run no
-ads. Has that changed?" and stop if it has not.
-
 ## What this job needs
 
 Ask these **one at a time**, skipping any the file above already answers (a section headed `## Settings: analyse-ad-performance`),
 and nothing else:
 
-1. Where do you run ads? [Meta, Google, or both]
-2. What do you want from the ads? [enquiries or messages / sales / visits to the website / being seen]
-3. What is one enquiry or sale worth paying for, roughly? [say a number, or "not sure"]
+1. What do you want from the ads? [enquiries or messages / sales / visits to the website / being seen]
+2. What is one enquiry or sale worth paying for, roughly? [say a number, or "not sure"]
 
 If they say yes to remembering at the end, save the answers under this heading:
 
 ```
 ## Settings: analyse-ad-performance
-Platforms:
 Goal: <enquiries | sales | visits | being seen>
 Worth paying per result:
 ```
@@ -41,7 +36,7 @@ Worth paying per result:
 ## Step 1: get the file
 
 If they already attached an export, go to Step 2. If not, ask "This week against last week, or this month against
-last month?" and then give the matching guide below. Give only the guide for their platform.
+last month?", then give these steps and wait. Without the file, stop: there is no other way.
 
 **Meta Ads Manager (labels as of December 2026; they move now and then)**
 1. Open Ads Manager and click the **Ads** tab, so each row is one ad.
@@ -51,15 +46,7 @@ last month?" and then give the matching guide below. Give only the guide for the
 5. Click **Reports** (or the export arrow), then **Export table data**, choose **.csv**, and export.
 6. Attach the file here.
 
-**Google Ads**
-1. Open **Campaigns**.
-2. Set the date range the same way.
-3. Click **Segment**, then **Time**, then **Week** (or **Month**).
-4. Click **Download** and choose **.csv**.
-5. Attach the file here.
-
-If they cannot find a button, ask for a screenshot of what they see and guide them from that. If they have no ad
-account, say this skill is not for them yet and stop.
+If they cannot find a button, ask for a screenshot of what they see and guide them from that.
 
 ## Step 2: check the file before you trust it
 

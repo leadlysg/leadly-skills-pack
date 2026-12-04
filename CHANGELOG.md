@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 (2026-12-04)
+
+Ten new skills: watch my competitors, reply to my reviews, write ads from what worked, reply to my enquiries, follow up my quotes, write my newsletter, win back past customers, plan my promotions, report on my website, report the month. Each skill now needs one fixed tool or none: plan my posts needs Canva, clean up my mailbox needs Gmail, analyse my ads takes a Meta export.
+
 ## 0.3.6 (2026-12-04)
 
 A privacy notice for the pack (PRIVACY.md).

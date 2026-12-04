@@ -1,8 +1,8 @@
 ---
 name: content-consistency
-description: "Plan social media content that looks and sounds like one business, using their saved Brand Kit. Use it when the person says 'plan my posts', 'plan my content', 'content for next month', 'twelve posts', 'what should I post', 'social media plan', 'make my posts consistent', or asks for posts in their brand. It needs the Brand Kit and asks for it if missing. It plans twelve posts for the next four weeks in a table with captions in their voice, and makes the pictures in Canva when Canva is connected, or writes a picture brief for each post when it is not."
+description: "Plan and design social media posts that look and sound like one business, in Canva. It needs Canva connected; without it, it stops. Use it when the person says 'plan my posts', 'plan my content', 'content for next month', 'twelve posts', 'what should I post', 'social media plan', 'make my posts consistent', or asks for posts in their brand. It plans twelve posts for the next four weeks in a table, writes the captions in their voice and makes each design in Canva."
 metadata:
-  version: 0.3.6
+  version: 0.4.0
 ---
 
 # Content consistency
@@ -17,7 +17,15 @@ first and only ask for what it does not already answer. If there is no such file
 below. Start with the first question itself: no preamble, no set-up, and do not mention a kit, a file or what is
 missing. Never fill gaps from memory of earlier chats: ask.
 
-Brand colours and fonts are not needed to start. If the file above has none, write the picture briefs without them.
+## This skill needs Canva
+
+It uses Canva to make each post's design. Look at the tools you actually have in this chat. If none of them is Canva, do not
+guess and do not offer another way. Say:
+
+"I need Canva connected to do this. In Claude: open **Plugins** in the sidebar, then the **Connectors** tab, find
+Canva and add it. In ChatGPT: open **Plugins** in the sidebar, find Canva and add it. Then ask me again."
+
+Then stop.
 
 ## What this job needs
 
@@ -40,17 +48,6 @@ Channels:
 Days:
 Themes:
 ```
-
-## What you can reach in this chat
-
-Look at the tools you actually have in this conversation. Do not guess and do not promise.
-
-- You have tools that search or read email: the mailbox is **connected**.
-- You have tools named for Canva: Canva is **connected**.
-- You have neither: that tool is **not connected**. The person may still use it; ask.
-
-If the kit's `## Tools` section says something different from what you can see now, believe what you can see now,
-and update the kit.
 
 ## Step 1: ask for this month's context, every time
 
@@ -82,12 +79,8 @@ Then ask "Change anything before I write them?". Change what they ask and nothin
 For each post, the caption in their voice: first line as in the table, two to five short lines, one clear ask, their
 usual sign-off if they have one. Match the length and manner of their sample. Hashtags only if their sample uses them.
 
-Then the picture:
-
-- **Canva is connected:** make each picture in Canva. Use their own templates and brand colours if you can find them;
-  ask which template to use if there are several. Give the link to each design. If Canva cannot do something, say what.
-- **Canva is not connected:** write a picture brief for each post in three lines: what it shows, the words on it, the
-  colours from the kit. Say once: "Connect Canva and I can make these for you."
+Then make each picture in Canva. Use their own templates and brand colours if you can find them; ask which template
+to use if there are several. Give the link to each design. If Canva cannot do something, say what.
 
 Deliver the twelve as one document they can keep, in date order.
 

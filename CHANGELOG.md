@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.4 (2026-12-04)
+
+A cleaner copy of the Leadly icon.
+
 ## 0.3.3 (2026-12-04)
 
 Install steps for the Claude app corrected: a paid plan is needed, and how to get updates.

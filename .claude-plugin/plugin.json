@@ -1,0 +1,28 @@
+{
+  "name": "leadly",
+  "version": "0.3.0",
+  "description": "Leadly Skills Pack for ChatGPT and Claude: marketing jobs your AI does the same way every time. Each skill works on its own. Nothing is sent, posted or deleted for you.",
+  "author": {
+    "name": "Leadly",
+    "email": "hello@leadly.sg",
+    "url": "https://www.leadly.sg"
+  },
+  "homepage": "https://www.leadly.sg",
+  "repository": "https://github.com/leadlysg-dev/leadly-skills-pack",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "marketing",
+    "small-business",
+    "ads",
+    "social-media",
+    "email",
+    "skills"
+  ],
+  "skills": [
+    "./skills/save-my-brand-kit",
+    "./skills/analyse-ad-performance",
+    "./skills/content-consistency",
+    "./skills/clean-up-my-mailbox"
+  ]
+}

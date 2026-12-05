@@ -1,6 +1,6 @@
 {
   "name": "leadly",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "description": "Marketing skills for Claude and ChatGPT, for small businesses in Singapore: ads, Google and AI search, enquiries and follow-up. Each skill does one job the same way every time. Nothing is sent, posted or changed without your yes.",
   "author": {
     "name": "Leadly",
@@ -10,7 +10,6 @@
   "homepage": "https://www.leadly.sg",
   "repository": "https://github.com/leadlysg/leadly-skills-pack",
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
   "displayName": "Leadly Skills Pack",
   "privacyPolicyUrl": "https://github.com/leadlysg/leadly-skills-pack/blob/main/PRIVACY.md",
   "termsOfServiceUrl": "https://www.leadly.sg/terms",

@@ -1,8 +1,12 @@
 # Changelog
 
+## 0.7.3 (2026-12-05)
+
+The icon file removed from the pack, for the Claude directory's image check.
+
 ## 0.7.2 (2026-12-05)
 
-The icon re-saved as a standard PNG for the Claude directory's checks.
+The icon re-saved as a standard PNG.
 
 ## 0.7.1 (2026-12-05)
 

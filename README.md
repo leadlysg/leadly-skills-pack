@@ -1,4 +1,4 @@
-<p align="center"><img src=".claude-plugin/icon.png" width="96" alt="Leadly"></p>
+<p align="center"><img src="https://www.leadly.sg/assets/leadly-bolt.png" width="96" alt="Leadly"></p>
 
 # Leadly Skills Pack
 
@@ -6,7 +6,7 @@
 marketing job the same way every time: it asks only what that job needs, does the work, and hands you the result.
 Nothing is sent, posted or changed without your yes.
 
-Built by [Leadly](https://www.leadly.sg). Version 0.7.2.
+Built by [Leadly](https://www.leadly.sg). Version 0.7.3.
 
 ## What are skills?
 

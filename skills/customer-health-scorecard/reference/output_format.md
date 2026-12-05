@@ -3,7 +3,7 @@
 Both examples use only the files in `samples/`. Today is 5 Dec 2026; the business is an invented pet groomer in
 Tampines selling Full groom, Bath only and a Teeth cleaning add-on.
 
-## A. Level 0: a bare list (`sample-bare-list.csv`)
+## A. Level 0: a bare list (`sample-bare-list.txt`)
 
 The whole chat reply:
 
@@ -29,7 +29,7 @@ regulars? Your own list will not be changed. [yes]
 
 No at-risk or ready list, no "at risk" question, no score.
 
-## B. Level 3: dates, visits, spend and services (`sample-partial-history.csv`)
+## B. Level 3: dates, visits, spend and services (`sample-partial-history.txt`)
 
 The owner said: at risk means no visit in 60 days.
 

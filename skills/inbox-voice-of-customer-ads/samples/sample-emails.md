@@ -24,7 +24,7 @@ identify a person.
 > From: Google Business Profile <noreply@business.example>
 > Date: 30 Nov 2026
 > Subject: You have a new review
-> Someone left a review for Hearth Bakes. See it on your profile.
+> Someone left a review for Hearth Bakes. See it on your listing.
 >
 > --- 3 ---
 > From: Priscilla Ong <priscilla.ong@mail.example>

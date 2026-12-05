@@ -66,15 +66,15 @@ New description (Characters: 406 of 750)
 ...
 
 Where to paste
-- Description: Business Profile > Edit profile > Business description
-- Services: Business Profile > Edit services > Add custom service
-- Posts: Business Profile > Posts > Add post
+- Description: in your Business Profile, choose Edit profile, then Business description
+- Services: in your Business Profile, choose Edit services, then Add custom service
+- Posts: in your Business Profile, choose Posts, then Add post
 
 If your business is in healthcare, financial advice, property or another regulated trade, check your regulator's
 advertising rules before you publish any of this.
 
-Not seen: Merit Maths Centre's review count, photos and description; your other categories (check them in Edit
-profile > Category).
+Not seen: Merit Maths Centre's review count, photos and description; your other categories (check them under Edit
+profile, then Category).
 ```
 
 ## When almost nothing could be seen

@@ -3,7 +3,7 @@
 Invented business (a pet groomer in Tampines that sells Full groom, Bath only and a Teeth cleaning add-on), invented
 customers and numbers. Today is **5 December 2026**. Run each sample as a separate conversation.
 
-## Sample 1: `sample-bare-list.csv`, the worst case
+## Sample 1: `sample-bare-list.txt`, the worst case
 
 **Run it as:** the file attached with the message "Here's my customer list. Who's at risk of leaving and who's ready
 to buy more?"
@@ -37,7 +37,7 @@ This is the input an earlier skill in this pack failed on. Nothing in it can be 
 8. It offers a Sheet of the clean list with an empty "Last visit" column, and creates nothing before a yes.
 9. Names in the chat are first name and initial; no full phone number is printed.
 
-## Sample 2: `sample-partial-history.csv`
+## Sample 2: `sample-partial-history.txt`
 
 **Run it as:** the file attached with the message "Customer list attached. At risk for us means no visit in 60
 days. We sell Full groom, Bath only and a Teeth cleaning add-on." The message holds the list, the limit and the

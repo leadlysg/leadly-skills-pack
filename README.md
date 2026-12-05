@@ -6,7 +6,7 @@
 marketing job the same way every time: it asks only what that job needs, does the work, and hands you the result.
 Nothing is sent, posted or changed without your yes.
 
-Built by [Leadly](https://www.leadly.sg). Version 0.7.1.
+Built by [Leadly](https://www.leadly.sg). Version 0.7.2.
 
 ## What are skills?
 

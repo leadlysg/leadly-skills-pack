@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.2 (2026-12-05)
+
+The icon re-saved as a standard PNG for the Claude directory's checks.
+
 ## 0.7.1 (2026-12-05)
 
 Sample files are plain text, and click paths are written in words, for the Claude directory's checks.

@@ -1,7 +1,7 @@
 {
   "name": "leadly",
-  "version": "0.5.1",
-  "description": "Leadly Skills Pack for ChatGPT and Claude: marketing jobs your AI does the same way every time. Each skill works on its own. Nothing is sent, posted or deleted for you.",
+  "version": "0.7.0",
+  "description": "Marketing skills for Claude and ChatGPT, for small businesses in Singapore: ads, Google and AI search, enquiries and follow-up. Each skill does one job the same way every time. Nothing is sent, posted or changed without your yes.",
   "author": {
     "name": "Leadly",
     "email": "hello@leadly.sg",
@@ -19,25 +19,26 @@
   "keywords": [
     "marketing",
     "small-business",
+    "singapore",
     "ads",
-    "social-media",
-    "email",
+    "local-seo",
+    "reviews",
+    "crm",
     "skills"
   ],
   "skills": [
-    "./skills/save-my-brand-kit",
-    "./skills/analyse-ad-performance",
-    "./skills/content-consistency",
-    "./skills/clean-up-my-mailbox",
-    "./skills/watch-competitors",
-    "./skills/reply-to-my-reviews",
-    "./skills/write-ads-from-what-worked",
-    "./skills/reply-to-enquiries",
-    "./skills/follow-up-quotes",
-    "./skills/monthly-newsletter",
-    "./skills/win-back-past-customers",
-    "./skills/plan-promotions",
-    "./skills/website-report",
-    "./skills/report-the-month"
+    "./skills/competitor-ad-spy",
+    "./skills/brief-to-drive-creative-pack",
+    "./skills/inbox-voice-of-customer-ads",
+    "./skills/campaign-launch-kit",
+    "./skills/google-business-profile-audit-and-rewrite",
+    "./skills/ai-search-visibility-check",
+    "./skills/review-sentiment-radar",
+    "./skills/inbox-lead-sweep",
+    "./skills/sales-call-debrief",
+    "./skills/review-request-blast",
+    "./skills/next-visit-upsell-prompt",
+    "./skills/customer-health-scorecard",
+    "./skills/leadly-skills"
   ]
 }

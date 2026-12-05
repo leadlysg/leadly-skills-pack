@@ -5,18 +5,18 @@
     "url": "https://www.leadly.sg"
   },
   "metadata": {
-    "description": "The Leadly Skills Pack for ChatGPT and Claude.",
-    "version": "0.5.1"
+    "description": "The Leadly Skills Pack for Claude and ChatGPT.",
+    "version": "0.7.0"
   },
   "plugins": [
     {
       "name": "leadly",
-      "description": "14 marketing skills for Claude and ChatGPT; each works on its own.",
+      "description": "12 marketing skills for Claude and ChatGPT; each does one job.",
       "source": "./"
     },
     {
       "name": "leadly-skills-pack-code",
-      "description": "15 marketing data skills for Claude Code and Codex, using your own DataForSEO, Firecrawl, OpenSEO and other keys.",
+      "description": "23 marketing skills for Claude Code and Codex that run scripts and use your own account keys.",
       "source": {
         "source": "github",
         "repo": "leadlysg/leadly-skills-pack-code"

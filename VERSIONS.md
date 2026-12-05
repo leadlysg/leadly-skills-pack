@@ -1,18 +1,17 @@
 # Versions
 
-| Skill | Version | Last updated |
-|---|---|---|
-| save-my-brand-kit | 0.5.1 | 2026-12-04 |
-| analyse-ad-performance | 0.5.1 | 2026-12-04 |
-| content-consistency | 0.5.1 | 2026-12-04 |
-| clean-up-my-mailbox | 0.5.1 | 2026-12-04 |
-| watch-competitors | 0.5.1 | 2026-12-04 |
-| reply-to-my-reviews | 0.5.1 | 2026-12-04 |
-| write-ads-from-what-worked | 0.5.1 | 2026-12-04 |
-| reply-to-enquiries | 0.5.1 | 2026-12-04 |
-| follow-up-quotes | 0.5.1 | 2026-12-04 |
-| monthly-newsletter | 0.5.1 | 2026-12-04 |
-| win-back-past-customers | 0.5.1 | 2026-12-04 |
-| plan-promotions | 0.5.1 | 2026-12-04 |
-| website-report | 0.5.1 | 2026-12-04 |
-| report-the-month | 0.5.1 | 2026-12-04 |
+| Skill | Pack version | Status | Last updated |
+|---|---|---|---|
+| competitor-ad-spy | 0.7.0 | Checked on a sample | 2026-12-05 |
+| brief-to-drive-creative-pack | 0.7.0 | Beta: not yet run on a live account | 2026-12-05 |
+| inbox-voice-of-customer-ads | 0.7.0 | Beta: not yet run on a live account | 2026-12-05 |
+| campaign-launch-kit | 0.7.0 | Beta: not yet run on a live account | 2026-12-05 |
+| google-business-profile-audit-and-rewrite | 0.7.0 | Beta: not yet run on a live account | 2026-12-05 |
+| ai-search-visibility-check | 0.7.0 | Checked on a sample | 2026-12-05 |
+| review-sentiment-radar | 0.7.0 | Checked on a sample | 2026-12-05 |
+| inbox-lead-sweep | 0.7.0 | Beta: not yet run on a live account | 2026-12-05 |
+| sales-call-debrief | 0.7.0 | Beta: not yet run on a live account | 2026-12-05 |
+| review-request-blast | 0.7.0 | Beta: not yet run on a live account | 2026-12-05 |
+| next-visit-upsell-prompt | 0.7.0 | Beta: not yet run on a live account | 2026-12-05 |
+| customer-health-scorecard | 0.7.0 | Beta: not yet run on a live account | 2026-12-05 |
+| leadly-skills | 0.7.0 | Checked on a sample | 2026-12-05 |

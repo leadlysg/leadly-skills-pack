@@ -83,6 +83,7 @@ This pack also installs in Claude Code and Codex:
 
 ```bash
 codex plugin marketplace add leadlysg/leadly-skills-pack
+codex plugin add leadly@leadly-skills-pack
 ```
 
 A second pack for coding agents, with skills that run scripts and use your own account keys, lives at

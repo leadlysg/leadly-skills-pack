@@ -1,0 +1,33 @@
+{
+  "name": "leadly-skills-pack",
+  "interface": {
+    "displayName": "Leadly Skills Pack"
+  },
+  "plugins": [
+    {
+      "name": "leadly",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "leadly-skills-pack-code",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/leadlysg/leadly-skills-pack-code.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
